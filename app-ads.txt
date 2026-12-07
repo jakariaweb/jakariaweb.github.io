@@ -166,6 +166,7 @@ xandr.com, 7353, RESELLER
 zetaglobal.net, 525, RESELLER
 zmaticoo.com, 5135195, RESELLER
 # Chartboost
+smartadserver.com, 4456, RESELLER, 060d053dcf45cbf3
 chartboost.com, 6b15c7bd62761b389797945f, DIRECT
 loopme.com, 22841, DIRECT, 6c8d5f95897a5a3b
 openx.com, 540421297, RESELLER, 6a698e2ec38604c6
